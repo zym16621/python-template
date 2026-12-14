@@ -1,7 +1,7 @@
 [tool.poetry]
-name = "llm_gateway"
+name = "python-template"
 version = "0.1.0"
-description = "A Gateway for LLM"
+description = "A python tempplate project"
 authors = ["lingotask"]
 readme = "README.md"
 package-mode = false
